@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/cover.jpg" alt="Châu Hân — Thiết kế hình ảnh ứng dụng trí tuệ nhân tạo" width="100%">
-</p>
-
 <h1 align="center">Jiu Han · Châu Hân</h1>
 <p align="center"><b>AI Researcher · AI Visual Designer · AI Key Visual Instructor</b><br>
 Ho Chi Minh City, Vietnam</p>
