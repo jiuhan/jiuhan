@@ -78,8 +78,8 @@ Mối quan tâm của tôi là cách AI tạo sinh thể hiện **văn hoá Vi�
 
 | Thời gian | Vai trò |
 |---|---|
-| 2026 – nay | **AI Key Visual Instructor** — Keyframe Multimedia School |
-| 2022 – nay | **AI Visual Design Manager** — Apollo English, Forest Music Group |
+| 2026 – nay | **AI Key Visual Instructor** — Keyframe Multimedia School | **AI Visual Design Trainer** — Apollo English
+| 2022 – nay | **AI Visual Design Manager** — Forest Music Group |
 | 2012 – 2021 | **Multimedia Design Lead** — RED2 Digital, VNG, VNTravel Group, GoViet, Wall Street English, Gameloft |
 | 2008 – 2012 | **Senior Graphic Designer** — Creative Land Agency, Mobile Magazine, Nhan Corp |
 
