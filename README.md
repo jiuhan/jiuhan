@@ -74,7 +74,7 @@ Mối quan tâm của tôi là cách AI tạo sinh thể hiện **văn hoá Vi�
 - **AI-Worker** — Talk *"Mang AI Creative Việt Nam đi global"* (2025)
 - **Dell Technologies** — Workshop *"A.I Art ứng dụng – Hành trình cảm hứng"* (06/2023)
 - Talk & workshop: *The Art of Making Dreams* · *Khám phá Midjourney AI* · *Bạn là AI trong vũ trụ Multimedia* (2024)
-- Cùng FPT Arena, Onemount, AWS, CapCut
+- Cộng tác cùng FPT Arena, Onemount, AWS, CapCut
 
 <p align="center"><img src="assets/talks-workshops.jpg" alt="Talks and workshops" width="80%"></p>
 
